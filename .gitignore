@@ -1,0 +1,11 @@
+.mvn/
+target/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.metadata/
+bin/
+*.log
+.DS_Store
